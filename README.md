@@ -90,3 +90,7 @@ To give another gesture an action, add it to `on_event()`.
 ## Credits
 
 Hand tracking and the bundled `gesture_recognizer.task` model are from [Google MediaPipe](https://github.com/google-ai-edge/mediapipe) (Apache 2.0). Video display uses [OpenCV](https://opencv.org).
+
+## License
+
+The code is released under the [MIT License](LICENSE). The bundled MediaPipe model keeps its own Apache 2.0 license.
